@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Toque de amor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f9fafb;
+      color: #333;
+    }
+
+    header {
+      background: white;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      color: #edcb24;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #555;
+      font-weight: bold;
+    }
+
+    .btn {
+      background: #fcd408;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    .hero img {
+      width: 500px;
+      border-radius: 20px;
+    }
+
+    section {
+      padding: 80px 60px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #fcd408;
+    }
+
+    .cta {
+      text-align: center;
+      background: #fcd408;
+      color: white;
+      border-radius: 20px;
+      padding: 60px;
+      width: 500px;
+      height: 300px;
+      margin-bottom: 30px;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #111;
+      color: white;
+    }
+
+    @media(max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .hero img {
+        width: 100%;
+        margin-top: 30px;
+      }
+    }
+
+    #bu{
+        width: 100px;
+        height: 100px;
+        border-radius: 25px;
+        color: #111;
+        background: #f9fafb;
+        padding: 10px;
+
+    }
+
+        #bu:hover{
+        width: 100px;
+        height: 100px;
+        border-radius: 25px;
+        color: #ffffff;
+        transition: 0.3s ease;
+        background: #4367ea;
+        padding: 10px;
+
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Toque de Amor</h1>
+  <nav>
+    <a href="#">Funcionalidades</a>
+    <a href="#">Planos</a>
+    <a href="#">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Tudo que seu pet precisa em um só lugar</h2>
+    <p>
+      Gerencie saúde, acompanhe metas, descubra conteúdos e conecte-se com outros tutores.
+    </p>
+    <a href="#" class="btn">Começar grátis</a>
+  </div>
+  <img src="https://odia.ig.com.br/_midias/jpg/2024/03/22/golden_retriever_2-32355064.jpg" alt="pet">
+</section>
+
+<section>
+  <h2 class="section-title">Por que usar nossa plataforma?</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Gestão Inteligente</h3>
+      <p>Acompanhe saúde, rotina e evolução do seu pet em tempo real.</p>
+    </div>
+
+    <div class="card">
+      <h3>IA Integrada</h3>
+      <p>Envie fotos e receba análises automáticas de comportamento e bem-estar.</p>
+    </div>
+
+    <div class="card">
+      <h3>Comunidade</h3>
+      <p>Compartilhe experiências e conecte-se com outros tutores.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Funcionalidades</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Monitoramento com IA</h3>
+      <p>Envio de fotos diárias com análise inteligente.</p>
+    </div>
+
+    <div class="card">
+      <h3>Metas e Conquistas</h3>
+      <p>Gamificação com níveis, badges e evolução.</p>
+    </div>
+
+    <div class="card">
+      <h3>Feed de Notícias</h3>
+      <p>Conteúdos atualizados sobre o mundo animal.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Adoção & Apoio</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Conecte-se com ONGs</h3>
+      <p>Encontre animais que precisam de um lar.</p>
+    </div>
+
+    <div class="card">
+      <h3>Ajude animais especiais</h3>
+      <p>Dê suporte a pets com necessidades específicas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Adote com facilidade</h3>
+      <p>Processo simples e direto para adoção.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Planos</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Free</h3>
+      <p>Funcionalidades básicas para começar</p>
+    </div>
+
+    <div class="card">
+      <h3>Pro</h3>
+      <p>IA avançada + relatórios completos</p>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <p>Insights avançados + integração veterinária</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Comece hoje a cuidar melhor do seu pet</h2>
+  <br><br>
+  <a href="#" id="bu">Criar Conta</a>
+</section>
+
+<footer>
+  <p>© 2026 Toque de Amor (SaaS) - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
